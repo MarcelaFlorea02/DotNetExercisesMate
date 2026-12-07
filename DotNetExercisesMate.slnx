@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="ClassesAndObjects/ClassesAndObjects.csproj" Id="16573fab-bbc1-42f5-ac9b-d337121c67bb" />
   <Project Path="DataHandling/DataHandling.csproj" Id="2aa7e6c7-c4b9-4b53-84b7-f504c7735715" />
   <Project Path="EcGr1/EcGr1.csproj" Id="d67de00b-4dce-44b1-bfb9-97ca68736d0d" />
   <Project Path="ErrorsAndExceptions/ErrorsAndExceptions.csproj" Id="804b9c88-d342-46f0-a288-a9459023c3bb" />
